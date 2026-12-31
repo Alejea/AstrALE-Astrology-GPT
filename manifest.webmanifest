@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "AstrALE – Studio astrologico",
+  "short_name": "AstrALE",
+  "description": "Temi natali e transiti astrologici con Swiss Ephemeris, anche offline.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf2f8",
+  "theme_color": "#edf2f8",
+  "icons": [
+    {"src": "icons/astrale-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/astrale-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
