@@ -1,7 +1,8 @@
-const CACHE='astrale-offline-v9';
+const CACHE='astrale-offline-v11';
 const PATHS = [
   "age-context.js",
   "app.js",
+  "archive.js",
   "cities/1.json",
   "cities/10.json",
   "cities/11.json",
